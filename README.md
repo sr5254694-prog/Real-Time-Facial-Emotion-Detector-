@@ -1,56 +1,44 @@
-# About Me
+# Real-Time Facial Emotion Detector
 
-I am an aspiring Cyber Security and Ethical Hacking professional with a strong foundation in programming, AI, and system-level problem-solving. I am currently pursuing hands-on learning in Python, Linux, Networking, and Cyber Security principles, with practical projects to demonstrate my coding and analytical skills.
+A webcam application that detects faces and classifies the facial expression in real time. Final-year BSc IT project, University of Mumbai (2026).
 
-## Career Focus
+## What it does
+- Trains a CNN classifier on the FER2013 dataset (train.py)
+- Runs the trained model on live webcam input (emotion_webcam.py)
+- Shows the predicted emotion, a confidence score and a bounding box for each face
+- Has an "unclassified" label, so a face is not forced into an emotion it is not showing
+- Shows "No Face Detected" when no frontal face is found
 
-My goal is to pursue a Master's degree in Cyber Security and build a career in Ethical Hacking and Security Analysis. I am passionate about understanding system vulnerabilities, securing networks, and applying ethical hacking techniques to protect digital environments. I am continuously enhancing my skills through projects, online courses, and hands-on practice to become a globally competent Cyber Security professional.
+## Test results
+Tested with one photo per emotion (a small informal test, not a full evaluation):
 
-## Skills & Learning
+| Emotion | Confidence |
+|---|---|
+| Happy | 94.7% |
+| Surprise | 92.9% |
+| Neutral | 73.9% |
+| Sad | 70.0% |
+| Fear | 49.0% |
+| Angry | 46.8% |
 
-### Technical Skills
-- Python (currently learning, focus on scripting and automation for Cyber Security)
-- Linux Basics (command line & system navigation)
-- Networking Fundamentals (TCP/IP, ports, protocols)
-- AI & Machine Learning (Python projects including Real-Time Facial Emotion Detection)
-- Cyber Security Fundamentals (ethical hacking labs, security principles)
+## Limitations
+- Fear and angry were the weakest classes
+- A face turned to the side is not detected
+- A face alone does not tell how a person feels. Evaluation on the full FER2013 test set is future work.
 
-### Courses & Learning (In Progress)
-- Currently learning multiple IT-related courses covering Programming, Cyber Security, Ethical Hacking, and Networking through online platforms.
-- Hands-on practice through projects and tutorials; certificates will be added upon course completion.
+## Files
+- train.py: trains the CNN on FER2013 and saves the model
+- emotion_webcam.py: runs the saved model on live webcam input
+- model.h5: trained model
+- Project_Demo.docx: project report and demo
 
-### Soft Skills & Creativity
-- Creative and analytical thinking demonstrated through awards in drawing competitions.
-- Strong problem-solving skills and project development experience.
+## How to run
+1. Install the libraries: pip install opencv-python numpy tensorflow
+2. (Optional) python train.py, to train the model again
+3. python emotion_webcam.py, to start the webcam application. Press q to quit.
 
-## Projects
+## Tech
+Python, OpenCV, NumPy, CNN, FER2013
 
-### Real-Time Facial Emotion Detection
-This project focuses on detecting human facial emotions in real time using computer vision and machine learning techniques. It demonstrates the practical application of AI in understanding human emotions through facial expressions.
-
-#### Overview
-Facial emotion recognition plays an important role in human–computer interaction. This project captures live video input through a webcam and classifies facial expressions into different emotional categories.
-
-#### Technologies Used
-- Python
-- OpenCV
-- Machine Learning
-- Deep Learning (CNN)
-- NumPy
-
-#### Key Features
-- Real-time facial emotion detection
-- Multiple emotion classification
-- Live webcam-based processing
-- Practical AI implementation
-
-#### Project Type
-Academic and practical project developed as part of a BSc IT program.
-
-#### Future Scope
-- Improve accuracy using advanced deep learning models
-- Emotion analytics and reporting
-- Integration with real-world applications
-
-[GitHub Repository Link](https://github.com/sr5254694-prog
-
+## Author
+Reshma Shaikh. Interested in computer vision and machine learning.
