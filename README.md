@@ -41,4 +41,4 @@ Tested with one photo per emotion (a small informal test, not a full evaluation)
 Python, OpenCV, NumPy, CNN, FER2013
 
 ## Author
-Reshma Shaikh. Interested in computer vision and machine learning.
+Reshma Shaikh. Interested in artificial intelligence, machine learning and omputer vision.
